@@ -1,0 +1,603 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Nqobani Development Initiative | Creating digitally empowered communities</title>
+
+    <meta
+      name="description"
+      content="A South African non-profit company closing the digital divide in underserved communities through digital literacy, career guidance, IT skills and community innovation."
+    />
+
+    <link rel="icon" href="assets/images/mark.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script src="js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      /* Scroll reveal */
+      .motion-reveal {
+        opacity: 0;
+        transform: translateY(26px);
+        transition:
+          opacity 0.75s ease,
+          transform 0.75s cubic-bezier(0.2, 0.7, 0.2, 1);
+        transition-delay: var(--reveal-delay, 0ms);
+      }
+
+      .motion-reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Hero entrance */
+      .hero-copy > * {
+        animation: hero-enter 0.8s both cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+
+      .hero-copy > *:nth-child(1) {
+        animation-delay: 0.12s;
+      }
+
+      .hero-copy > *:nth-child(2) {
+        animation-delay: 0.28s;
+      }
+
+      .hero-copy > *:nth-child(3) {
+        animation-delay: 0.42s;
+      }
+
+      .hero-image {
+        animation: hero-image-enter 1s 0.2s both cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+
+      .hero-image img {
+        animation: gentle-float 6s 1.2s ease-in-out infinite;
+      }
+
+      /* Card hover */
+      .card,
+      .on-dark a.block {
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease,
+          background-color 0.3s ease;
+      }
+
+      .card:hover,
+      .on-dark a.block:hover {
+        transform: translateY(-7px);
+        box-shadow: 0 18px 38px rgba(35, 24, 18, 0.12);
+      }
+
+      /* Button hover */
+      .btn {
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease,
+          background-color 0.25s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 9px 20px rgba(35, 24, 18, 0.16);
+      }
+
+      /* Icon hover */
+      .icon {
+        transition: transform 0.35s ease;
+      }
+
+      .card:hover .icon,
+      .on-dark a.block:hover .icon {
+        transform: scale(1.1) rotate(-4deg);
+      }
+
+      .stat {
+        display: inline-block;
+      }
+
+      @keyframes hero-enter {
+        from {
+          opacity: 0;
+          transform: translateY(22px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes hero-image-enter {
+        from {
+          opacity: 0;
+          transform: translateX(32px) scale(0.97);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0) scale(1);
+        }
+      }
+
+      @keyframes gentle-float {
+        0%, 100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-8px);
+        }
+      }
+
+      /* Accessibility */
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+          scroll-behavior: auto !important;
+        }
+
+        .motion-reveal {
+          opacity: 1;
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+
+  <body data-page="home">
+    <header id="site-header"></header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="rings">
+        <div class="wrap grid lg:grid-cols-2 gap-14 items-center py-14 lg:py-24">
+          <div class="hero-copy">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-light">
+              Creating
+              <span class="font-medium">digitally empowered</span> communities.
+            </h1>
+
+            <p class="lead mt-6 max-w-xl">
+              A South African non-profit company bridging the digital divide in
+              underserved communities through skills development, innovation and
+              economic empowerment.
+            </p>
+
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="our-work.html" class="btn btn-primary">Explore our work</a>
+              <a href="about.html" class="btn btn-ghost">Who we are</a>
+            </div>
+          </div>
+
+          <div class="offset mr-4 lg:mr-0 hero-image">
+            <img
+              src="assets/images/classroom.jpg"
+              width="1100"
+              height="615"
+              alt="Facilitator teaching learners in a community classroom"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+
+        <div class="wrap pb-10">
+          <ul class="flex flex-wrap justify-between gap-x-8 gap-y-3 font-display text-[1.05rem]">
+            <li class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-orange"></span>
+              Digital literacy
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-orange"></span>
+              Skills development
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-orange"></span>
+              Community innovation
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-orange"></span>
+              Registered NPC with an Anti-Fraud and Anti-Corruption Policy
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Introduction -->
+      <section class="section">
+        <div class="wrap grid lg:grid-cols-2 gap-14 items-center">
+          <div class="offset alt order-2 lg:order-1 ml-4 lg:ml-0">
+            <img
+              src="assets/images/community.jpg"
+              width="1200"
+              height="480"
+              class="aspect-[4/3] object-left"
+              alt="Township community under rising concentric rings with a Wi-Fi signal"
+            />
+          </div>
+
+          <div class="order-1 lg:order-2">
+            <h2 class="h2">
+              A digital empowerment <mark>partner</mark> for underserved communities
+            </h2>
+
+            <p class="mt-5">
+              The Nqobani Development Initiative NPC was established to close
+              the digital divide in underserved communities and, through this,
+              to unlock skills development, entrepreneurship and economic
+              participation.
+            </p>
+
+            <p class="mt-4">
+              South Africa’s high unemployment, particularly among youth, is
+              increasingly a function not only of a shortage of jobs but of a
+              shortage of <strong>digital readiness</strong>: the ability to
+              use, apply and benefit from technology in education, work and
+              daily life. We exist to change that.
+            </p>
+
+            <p class="mt-4">
+              We treat digital literacy as a foundation for systemic change
+              rather than a once-off course, and we deliver on the ground in
+              townships, rural areas and other underserved communities.
+            </p>
+
+            <a href="about.html" class="btn btn-ghost mt-7">Read our story</a>
+          </div>
+        </div>
+
+        <div class="wrap grid md:grid-cols-2 gap-5 mt-14">
+          <div class="card border-l-4 !border-l-orange">
+            <p class="label">Our vision</p>
+            <p class="font-display text-2xl mt-1 !text-ink">
+              To create digitally empowered communities.
+            </p>
+          </div>
+
+          <div class="card border-l-4 !border-l-taupe">
+            <p class="label">Our mission</p>
+            <p class="font-display text-2xl mt-1 !text-ink">
+              Empowering underserved communities with digital literacy for
+              greater inclusion.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Four stages -->
+      <section class="section on-tint">
+        <div class="wrap">
+          <div class="max-w-2xl">
+            <h2 class="h2">One journey, <mark>four stages</mark></h2>
+            <p class="lead mt-4">
+              An integrated digital-empowerment ecosystem that supports people
+              from first exposure to digital tools, through career readiness, to
+              enterprise and innovation.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
+            <article class="card">
+              <img class="icon mb-4" src="assets/icons/laptop.png" alt="" width="52" height="52" />
+              <p class="label">Stage 1</p>
+              <h3 class="h3">Digital Literacy Foundations</h3>
+              <p>
+                Building digital citizenship: analysing, applying and evaluating
+                online information, with an understanding of digital footprint,
+                online safety and responsible use.
+              </p>
+            </article>
+
+            <article class="card">
+              <img class="icon mb-4" src="assets/icons/compass.png" alt="" width="52" height="52" />
+              <p class="label">Stage 2</p>
+              <h3 class="h3">Career Guidance &amp; Workplace Readiness</h3>
+              <p>
+                Career guidance, mentorship and workplace-readiness support for
+                youth and young adults, contributing to holistic growth and
+                well-being.
+              </p>
+            </article>
+
+            <article class="card">
+              <img class="icon mb-4" src="assets/icons/chip.png" alt="" width="52" height="52" />
+              <p class="label">Stage 3</p>
+              <h3 class="h3">IT Skills &amp; Technical Training</h3>
+              <p>
+                Innovative IT programmes that build critical technical skills,
+                from basic computer literacy to more specialised competencies.
+              </p>
+            </article>
+
+            <article class="card">
+              <img class="icon mb-4" src="assets/icons/network.png" alt="" width="52" height="52" />
+              <p class="label">Stage 4</p>
+              <h3 class="h3">Innovation &amp; Community Development</h3>
+              <p>
+                Advocating for and supporting the development and
+                commercialisation of technologies that respond to community
+                challenges.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Programme pillars -->
+      <section class="section on-dark">
+        <div class="wrap grid lg:grid-cols-[1fr_2fr] gap-12">
+          <div>
+            <h2 class="h2">Our four <mark>programme</mark> pillars</h2>
+            <p class="mt-5">
+              Accessible, on-the-ground delivery designed for the communities we
+              serve, from first digital skills to community enterprise.
+            </p>
+            <a href="our-work.html#pillars" class="btn btn-primary mt-7">
+              See all programmes
+            </a>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <a href="our-work.html#pillar-1" class="block rounded-2xl bg-white/[.07] hover:bg-white/[.12] p-6 transition-colors">
+              <img class="icon mb-4" src="assets/icons/globe.png" alt="" width="52" height="52" />
+              <h3 class="h3">Digital Literacy Skills Development</h3>
+              <p class="mt-2">
+                Basic and intermediate digital literacy for all ages, online
+                safety, and access to e-government, e-health and online banking.
+              </p>
+            </a>
+
+            <a href="our-work.html#pillar-2" class="block rounded-2xl bg-white/[.07] hover:bg-white/[.12] p-6 transition-colors">
+              <img class="icon mb-4" src="assets/icons/gradcap.png" alt="" width="52" height="52" />
+              <h3 class="h3">Youth Career Guidance &amp; Development</h3>
+              <p class="mt-2">
+                Career exposure, workplace readiness, mentorship with industry
+                professionals, and pathways planning.
+              </p>
+            </a>
+
+            <a href="our-work.html#pillar-3" class="block rounded-2xl bg-white/[.07] hover:bg-white/[.12] p-6 transition-colors">
+              <img class="icon mb-4" src="assets/icons/chip.png" alt="" width="52" height="52" />
+              <h3 class="h3">IT Skills Training</h3>
+              <p class="mt-2">
+                Computer literacy to technical training aligned to labour-market
+                and SETA-recognised outcomes.
+              </p>
+            </a>
+
+            <a href="our-work.html#pillar-4" class="block rounded-2xl bg-white/[.07] hover:bg-white/[.12] p-6 transition-colors">
+              <img class="icon mb-4" src="assets/icons/bulb-t.png" alt="" width="52" height="52" />
+              <h3 class="h3">Community Innovation &amp; Enterprise Development</h3>
+              <p class="mt-2">
+                Identifying and supporting community-based innovators, with
+                links to markets and mentorship.
+              </p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Starting phase and impact -->
+      <section class="section">
+        <div class="wrap grid lg:grid-cols-2 gap-12 items-start">
+          <div>
+            <h2 class="h2">Where we are <mark>starting</mark></h2>
+            <p class="lead mt-4">
+              Phase 1 (Year 1) is Foundation &amp; Pilot: governance and policy
+              development, accreditation and partnership development, and pilot
+              digital literacy and career guidance programmes.
+            </p>
+            <p class="mt-4">
+              Target: 200 community members reached across 2–3 pilot communities.
+            </p>
+            <a href="our-work.html#roadmap" class="btn btn-ghost mt-6">
+              View the roadmap
+            </a>
+          </div>
+
+          <div class="rounded-2xl bg-ink text-white p-7 sm:p-9">
+            <p class="label !text-[#ffb985]">Five-year impact targets</p>
+
+            <dl class="grid grid-cols-2 gap-x-6 gap-y-7 mt-5">
+              <div>
+                <dt class="sr-only">Individuals reached with digital literacy training</dt>
+                <dd>
+                  <span class="stat" data-count="5000">5,000</span>
+                  <p class="text-sm text-[#e6d6cc] mt-1">
+                    individuals reached with digital literacy training
+                  </p>
+                </dd>
+              </div>
+
+              <div>
+                <dt class="sr-only">Youth supported through career guidance</dt>
+                <dd>
+                  <span class="stat" data-count="10000">10,000</span>
+                  <p class="text-sm text-[#e6d6cc] mt-1">
+                    youth supported through career guidance
+                  </p>
+                </dd>
+              </div>
+
+              <div>
+                <dt class="sr-only">Individuals trained in IT skills</dt>
+                <dd>
+                  <span class="stat" data-count="3000">3,000</span>
+                  <p class="text-sm text-[#e6d6cc] mt-1">
+                    individuals trained in IT skills
+                  </p>
+                </dd>
+              </div>
+
+              <div>
+                <dt class="sr-only">Community innovators and enterprises supported</dt>
+                <dd>
+                  <span class="stat" data-count="100">100</span>
+                  <p class="text-sm text-[#e6d6cc] mt-1">
+                    community innovators and enterprises supported
+                  </p>
+                </dd>
+              </div>
+
+              <div class="col-span-2">
+                <dt class="sr-only">Communities reached</dt>
+                <dd>
+                  <span class="stat" data-count="20">20</span>
+                  <p class="text-sm text-[#e6d6cc] mt-1">communities reached</p>
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to action -->
+      <section class="section on-tint">
+        <div class="wrap text-center max-w-3xl">
+          <img
+            src="assets/images/mark.png"
+            alt=""
+            width="72"
+            height="72"
+            class="mx-auto mb-5 w-[72px] h-[72px]"
+          />
+
+          <h2 class="h2">
+            Let’s create <mark>digitally empowered</mark> communities
+          </h2>
+
+          <p class="lead mt-4">
+            To start 2026–2027 as a founding partner, we welcome a conversation.
+            Fund a cohort, give in kind, mentor and volunteer, or collaborate
+            with us.
+          </p>
+
+          <div class="mt-8 flex flex-wrap justify-center gap-3">
+            <a href="our-work.html#get-involved" class="btn btn-primary">
+              Ways to get involved
+            </a>
+            <a href="#contact" class="btn btn-ghost">Contact us</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="on-dark"></footer>
+
+    <script>
+      (() => {
+        const reduceMotion = window.matchMedia(
+          "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+        // Reveal content as it enters the viewport.
+        const revealTargets = document.querySelectorAll(
+          "main section:not(.rings) .h2, main section:not(.rings) .card, " +
+          "main section:not(.rings) .wrap > p, main section:not(.rings) .wrap > a, " +
+          "main section:not(.rings) .wrap > div > p, main section:not(.rings) .wrap > div > img"
+        );
+
+        revealTargets.forEach((element, index) => {
+          element.classList.add("motion-reveal");
+
+          if (element.classList.contains("card")) {
+            element.style.setProperty(
+              "--reveal-delay",
+              `${(index % 4) * 90}ms`
+            );
+          }
+        });
+
+        if (reduceMotion || !("IntersectionObserver" in window)) {
+          revealTargets.forEach(element =>
+            element.classList.add("is-visible")
+          );
+        } else {
+          const observer = new IntersectionObserver(
+            (entries, currentObserver) => {
+              entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  currentObserver.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: "0px 0px -35px 0px" }
+          );
+
+          revealTargets.forEach(element => observer.observe(element));
+        }
+
+        // Animate the impact figures.
+        const stats = document.querySelectorAll(".stat[data-count]");
+
+        const countUp = element => {
+          const target = Number(element.dataset.count);
+
+          if (!Number.isFinite(target)) return;
+
+          if (reduceMotion) {
+            element.textContent = target.toLocaleString("en-ZA");
+            return;
+          }
+
+          const duration = 1400;
+          const startTime = performance.now();
+
+          const animate = now => {
+            const progress = Math.min((now - startTime) / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+
+            element.textContent = Math.round(
+              target * eased
+            ).toLocaleString("en-ZA");
+
+            if (progress < 1) requestAnimationFrame(animate);
+          };
+
+          requestAnimationFrame(animate);
+        };
+
+        if ("IntersectionObserver" in window && !reduceMotion) {
+          const statsObserver = new IntersectionObserver(
+            (entries, currentObserver) => {
+              entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                  countUp(entry.target);
+                  currentObserver.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.5 }
+          );
+
+          stats.forEach(stat => statsObserver.observe(stat));
+        } else {
+          stats.forEach(countUp);
+        }
+      })();
+    </script>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

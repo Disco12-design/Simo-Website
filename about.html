@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About Us | The Nqobani Development Initiative</title>
+    <meta
+      name="description"
+      content="Who we are, what we stand for, why digital readiness matters, and how The Nqobani Development Initiative is run and funded."
+    />
+    <link rel="icon" href="assets/images/mark.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script src="js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="about">
+    <header id="site-header"></header>
+    <main id="main">
+      <section class="rings">
+        <div
+          class="wrap py-14 lg:py-20 grid lg:grid-cols-[2fr_1fr] gap-10 items-center"
+        >
+          <div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-light">
+              About <span class="font-medium">Us</span>
+            </h1>
+            <p class="lead mt-5 max-w-2xl">
+              A digital empowerment partner for underserved communities: who we
+              are, what we stand for, and how we are run.
+            </p>
+          </div>
+          <img
+            src="assets/images/mark.png"
+            alt=""
+            width="200"
+            height="200"
+            class="hidden lg:block w-40 justify-self-end"
+          />
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap grid lg:grid-cols-2 gap-14 items-start">
+          <div>
+            <h2 class="h2">Our <mark>story</mark></h2>
+            <p class="mt-5">
+              The Nqobani Development Initiative NPC is a South African
+              non-profit company established to close the digital divide in
+              underserved communities and, through this, to unlock skills
+              development, entrepreneurship and economic participation.
+            </p>
+            <p class="mt-4">
+              Persistent unemployment, particularly among youth, is a function
+              not only of a shortage of jobs but of a shortage of
+              <strong>digital readiness</strong>. We respond through accessible
+              digital literacy training, IT skills programmes, youth career
+              guidance and community-based innovation support in townships,
+              rural areas and other underserved communities.
+            </p>
+            <p class="mt-4">
+              Unlike generic training providers, we treat digital literacy as a
+              <strong>foundation for systemic change</strong> rather than a
+              once-off course. Participants progress from basic digital
+              citizenship, through career readiness, into pathways for
+              employment, further study or entrepreneurship, while we support
+              the commercialisation of local, community-driven innovations.
+            </p>
+          </div>
+          <div class="grid gap-5">
+            <div class="card border-l-4 !border-l-orange">
+              <p class="label">Our vision</p>
+              <p class="font-display text-2xl mt-1 !text-ink">
+                To create digitally empowered communities.
+              </p>
+            </div>
+            <div class="card border-l-4 !border-l-taupe">
+              <p class="label">Our mission</p>
+              <p class="font-display text-2xl mt-1 !text-ink">
+                Empowering underserved communities with digital literacy for
+                greater inclusion.
+              </p>
+              <p class="mt-3 text-sm">
+                The mission emphasises agency (“empowering”), targeted action
+                (“underserved communities”) and purpose (“greater inclusion”):
+                digital literacy as a tool for systemic change, not just
+                technical training.
+              </p>
+            </div>
+            <div class="offset alt mt-3 ml-3">
+              <img
+                src="assets/images/community.jpg"
+                width="1200"
+                height="480"
+                class="aspect-[5/2]"
+                alt="Illustration of a community lit by concentric rings of light"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section on-tint" id="why">
+        <div class="wrap grid lg:grid-cols-[1fr_1.4fr] gap-12">
+          <div>
+            <h2 class="h2">Why this <mark>matters</mark></h2>
+            <p class="lead mt-4">
+              Digital exclusion deepens existing inequality. These are the four
+              reasons our work matters.
+            </p>
+          </div>
+          <div>
+            <div class="card !p-0 mt-3">
+              <h3>
+                <button
+                  class="acc-btn"
+                  id="acc-b1"
+                  aria-expanded="true"
+                  aria-controls="acc-p1"
+                >
+                  Addressing the digital divide as a social justice issue
+                </button>
+              </h3>
+              <div
+                class="acc-panel open"
+                id="acc-p1"
+                role="region"
+                aria-labelledby="acc-b1"
+              >
+                <div>
+                  <p>
+                    Equity and fairness, breaking cycles of poverty, promoting
+                    social inclusion.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="card !p-0 mt-3">
+              <h3>
+                <button
+                  class="acc-btn"
+                  id="acc-b2"
+                  aria-expanded="false"
+                  aria-controls="acc-p2"
+                >
+                  Fostering economic empowerment
+                </button>
+              </h3>
+              <div
+                class="acc-panel"
+                id="acc-p2"
+                role="region"
+                aria-labelledby="acc-b2"
+              >
+                <div><p>Jobs and entrepreneurship.</p></div>
+              </div>
+            </div>
+            <div class="card !p-0 mt-3">
+              <h3>
+                <button
+                  class="acc-btn"
+                  id="acc-b3"
+                  aria-expanded="false"
+                  aria-controls="acc-p3"
+                >
+                  Enabling access to essential services
+                </button>
+              </h3>
+              <div
+                class="acc-panel"
+                id="acc-p3"
+                role="region"
+                aria-labelledby="acc-b3"
+              >
+                <div><p>Health, education and finance access.</p></div>
+              </div>
+            </div>
+            <div class="card !p-0 mt-3">
+              <h3>
+                <button
+                  class="acc-btn"
+                  id="acc-b4"
+                  aria-expanded="false"
+                  aria-controls="acc-p4"
+                >
+                  Promoting individual growth
+                </button>
+              </h3>
+              <div
+                class="acc-panel"
+                id="acc-p4"
+                role="region"
+                aria-labelledby="acc-b4"
+              >
+                <div>
+                  <p>
+                    We build confidence, self-efficacy and agency in every
+                    participant, enabling them to contribute to their households
+                    and communities.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="challenge">
+        <div class="wrap">
+          <div class="max-w-2xl">
+            <h2 class="h2">Three gaps, <mark>one integrated</mark> response</h2>
+            <p class="lead mt-4">
+              Digital exclusion is not only about devices and connectivity. Even
+              where connectivity exists, many people lack the confidence,
+              literacy and applied knowledge to use digital tools for learning,
+              income generation or civic participation.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-3 gap-5 mt-10">
+            <article class="card">
+              <img
+                class="icon mb-4"
+                src="assets/icons/laptop.png"
+                alt=""
+                width="52"
+                height="52"
+              />
+              <h3 class="h3">The Digital Literacy Gap</h3>
+              <ul class="ticks mt-2">
+                <li>Limited exposure to computers, devices and the internet</li>
+                <li>
+                  Low confidence using digital tools for learning, work-seeking
+                  and daily transactions
+                </li>
+                <li>
+                  Weak understanding of online safety and digital footprint
+                </li>
+              </ul>
+            </article>
+            <article class="card">
+              <img
+                class="icon mb-4"
+                src="assets/icons/compass.png"
+                alt=""
+                width="52"
+                height="52"
+              />
+              <h3 class="h3">The Youth Employability Gap</h3>
+              <ul class="ticks mt-2">
+                <li>
+                  Limited career guidance and exposure to the world of work
+                </li>
+                <li>
+                  Mismatch between what young people learn and what employers
+                  need
+                </li>
+                <li>Little access to mentorship and structured pathways</li>
+              </ul>
+            </article>
+            <article class="card">
+              <img
+                class="icon mb-4"
+                src="assets/icons/bulb-t.png"
+                alt=""
+                width="52"
+                height="52"
+              />
+              <h3 class="h3">The Innovation &amp; Enterprise Gap</h3>
+              <ul class="ticks mt-2">
+                <li>
+                  Local innovators lack the skills, support and networks to
+                  commercialise ideas
+                </li>
+                <li>Limited access to IT infrastructure and incubation</li>
+                <li>Weak links to the wider digital economy</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section on-tint" id="values">
+        <div class="wrap">
+          <h2 class="h2">What we <mark>stand for</mark></h2>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
+            <article class="card">
+              <img
+                class="icon mb-4"
+                src="assets/icons/shield.png"
+                alt=""
+                width="52"
+                height="52"
+              />
+              <h3 class="h3">Accountability</h3>
+              <p>
+                Transparency and accountability are embedded in our operations.
+                Our actions demonstrate honesty, responsibility and
+                answerability, enforced through our Anti-Fraud and
+                Anti-Corruption Policy.
+              </p>
+            </article>
+            <article class="card">
+              <img
+                class="icon mb-4"
+                src="assets/icons/scales.png"
+                alt=""
+                width="52"
+                height="52"
+              />
+              <h3 class="h3">Equity &amp; Social Justice</h3>
+              <p>
+                The digital divide exacerbates existing inequalities. Digital
+                literacy levels the playing field, so everyone has equal
+                opportunity to access information, services and participation.
+              </p>
+            </article>
+            <article class="card">
+              <img
+                class="icon mb-4"
+                src="assets/icons/person.png"
+                alt=""
+                width="52"
+                height="52"
+              />
+              <h3 class="h3">Empowerment</h3>
+              <p>
+                We build confidence, self-efficacy and agency in every
+                participant, enabling them to navigate the modern world and to
+                contribute to their households and communities.
+              </p>
+            </article>
+            <article class="card">
+              <img
+                class="icon mb-4"
+                src="assets/icons/bulb-t.png"
+                alt=""
+                width="52"
+                height="52"
+              />
+              <h3 class="h3">Innovation &amp; Inclusion</h3>
+              <p>
+                We advocate for and support technologies and innovations that
+                respond directly to community challenges, so that innovation is
+                inclusive rather than the preserve of the already-connected.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="approach">
+        <div class="wrap">
+          <div class="max-w-2xl">
+            <h2 class="h2">
+              Our approach to <mark>community</mark> development
+            </h2>
+            <p class="lead mt-4">Our theory of change: how change happens.</p>
+          </div>
+          <div
+            class="grid lg:grid-cols-[1fr_auto_1fr_auto_1fr] gap-4 items-stretch mt-10"
+          >
+            <div class="card">
+              <p class="label">If</p>
+              <p class="mt-1">
+                Individuals and communities in underserved areas gain digital
+                literacy training, career guidance, IT skills development and
+                innovation support…
+              </p>
+            </div>
+            <p
+              class="hidden lg:flex items-center text-3xl text-orange"
+              aria-hidden="true"
+            >
+              &rsaquo;
+            </p>
+            <div class="card">
+              <p class="label">Then</p>
+              <p class="mt-1">
+                …they become more digitally confident, more employable, better
+                equipped to pursue further education or self-employment, and
+                better positioned to shape the digital economy…
+              </p>
+            </div>
+            <p
+              class="hidden lg:flex items-center text-3xl text-orange"
+              aria-hidden="true"
+            >
+              &rsaquo;
+            </p>
+            <div class="card">
+              <p class="label">Resulting in</p>
+              <ul class="ticks mt-1">
+                <li>Reduced digital exclusion</li>
+                <li>Improved youth employability</li>
+                <li>Greater participation in the formal and digital economy</li>
+                <li>Stronger local innovation and enterprise</li>
+                <li>
+                  Better access to health, education, government services and
+                  financial inclusion
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="rounded-2xl bg-orange text-ink p-7 sm:p-9 mt-6">
+            <p class="font-display font-semibold">Long-term impact</p>
+            <p class="font-display text-xl sm:text-2xl mt-2">
+              An inclusive digital society in which underserved communities are
+              equipped, connected and empowered to participate fully in, and
+              benefit from, the digital economy.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section on-tint" id="governance">
+        <div class="wrap">
+          <div class="max-w-3xl">
+            <h2 class="h2">Governance <mark>and people</mark></h2>
+            <p class="lead mt-4">
+              A lean, mission-driven NPC with strong governance. A governance
+              Board provides non-executive oversight, strategic direction and
+              fiduciary accountability, including oversight of our Anti-Fraud
+              and Anti-Corruption Policy. A small core team is supported by
+              contract trainers, volunteers and interns as programmes grow.
+            </p>
+          </div>
+          <h3 class="h3 mt-10">Our core team</h3>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-4">
+            <div class="card">
+              <h3 class="h3">Executive Director</h3>
+              <p>
+                Strategic leadership, stakeholder and funder relations, overall
+                accountability
+              </p>
+            </div>
+            <div class="card">
+              <h3 class="h3">Programmes Manager</h3>
+              <p>
+                Design, delivery and quality assurance of all four pillars,
+                including learner management and compliance
+              </p>
+            </div>
+            <div class="card">
+              <h3 class="h3">Digital Literacy &amp; IT Skills Coordinator</h3>
+              <p>
+                Coordinates training delivery, facilitators and learner support
+              </p>
+            </div>
+            <div class="card">
+              <h3 class="h3">Youth Career Guidance Officer</h3>
+              <p>
+                Career guidance, mentorship and workplace-readiness support for
+                youth
+              </p>
+            </div>
+            <div class="card">
+              <h3 class="h3">
+                Community Innovation &amp; Partnerships Officer
+              </h3>
+              <p>
+                Supports community innovators; manages corporate, government and
+                donor partnerships
+              </p>
+            </div>
+            <div class="card">
+              <h3 class="h3">Finance &amp; Administration Officer</h3>
+              <p>
+                Financial management, grant and donor reporting, HR
+                administration and compliance
+              </p>
+            </div>
+          </div>
+          <p class="mt-6 max-w-3xl">
+            Extended capacity: contract trainers and facilitators engaged per
+            programme cycle, community volunteers and mentors, and interns and
+            graduate volunteers supporting delivery and monitoring &amp;
+            evaluation.
+          </p>
+        </div>
+      </section>
+
+      <section class="section on-dark" id="funding">
+        <div class="wrap">
+          <div class="max-w-3xl">
+            <h2 class="h2">
+              A blended, <mark>mission-aligned</mark> funding model
+            </h2>
+            <p class="mt-4">
+              As a registered NPC, all income is directed towards programme
+              delivery, organisational sustainability and impact. A blended
+              funding model reduces dependency on any single source.
+            </p>
+          </div>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
+            <div class="rounded-2xl bg-white/[.07] p-6">
+              <h3 class="h3">Corporate CSI &amp; ESD</h3>
+              <p class="mt-2">
+                CSI budgets, B-BBEE Skills Development and ESD spend,
+                digital-inclusion sponsorships
+              </p>
+            </div>
+            <div class="rounded-2xl bg-white/[.07] p-6">
+              <h3 class="h3">Government &amp; SETA</h3>
+              <p class="mt-2">
+                SETA discretionary grants, departmental digital-inclusion and
+                skills programmes, provincial and municipal grants
+              </p>
+            </div>
+            <div class="rounded-2xl bg-white/[.07] p-6">
+              <h3 class="h3">Donors &amp; DFIs</h3>
+              <p class="mt-2">
+                Local and international donor grants, DFI programme funding and
+                foundation grants
+              </p>
+            </div>
+            <div class="rounded-2xl bg-white/[.07] p-6">
+              <h3 class="h3">Programme &amp; Training Fees</h3>
+              <p class="mt-2">
+                Fee-for-service training where funded by a paying partner, such
+                as a corporate-sponsored cohort
+              </p>
+            </div>
+            <div class="rounded-2xl bg-white/[.07] p-6">
+              <h3 class="h3">Consulting &amp; Advisory</h3>
+              <p class="mt-2">
+                Digital inclusion advisory, skills audits and M&amp;E services
+                for partners on a cost-recovery basis
+              </p>
+            </div>
+            <div class="rounded-2xl bg-white/[.07] p-6">
+              <h3 class="h3">In-Kind Contributions</h3>
+              <p class="mt-2">
+                Donated equipment, connectivity, venues and volunteer or
+                professional time
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div
+            class="rounded-2xl bg-ink text-white p-8 sm:p-10 grid md:grid-cols-[auto_1fr] gap-6 items-center"
+          >
+            <img
+              src="assets/icons/shield.png"
+              alt=""
+              width="72"
+              height="72"
+              class="w-[72px] h-[72px]"
+            />
+            <div>
+              <h2 class="font-display text-2xl">Accountability</h2>
+              <p class="mt-2 text-[#e6d6cc]">
+                Our Anti-Fraud and Anti-Corruption Policy keeps our actions
+                honest, responsible and answerable, and our Board oversees it.
+              </p>
+              <a href="our-work.html#get-involved" class="btn btn-primary mt-5"
+                >Partner with us</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="site-footer" class="on-dark"></footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
