@@ -21,7 +21,7 @@
         <button class="nav-link" aria-expanded="false" aria-controls="work-menu" aria-label="Our Work sections" id="dd-btn">&#9662;</button>
         <div class="dd" id="work-menu">${workItems.map((i) => `<a href="${i[0]}">${i[1]}</a>`).join("")}</div>
       </div>
-      <a href="our-work.html#get-involved" class="btn btn-primary">Get involved</a>
+      <a href="contact-us.html" class="btn btn-primary">Get involved</a>
     </nav>
     <button id="menu-btn" class="lg:hidden btn btn-ghost !px-4" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
   </div>
@@ -35,7 +35,7 @@
         )
         .join("")}
       ${workItems.map((i) => `<a href="${i[0]}" class="py-2.5 pl-4 text-taupe">${i[1]}</a>`).join("")}
-      <a href="our-work.html#get-involved" class="btn btn-primary mt-4">Get involved</a>
+      <a href="contact-us.html" class="btn btn-primary mt-4">Get involved</a>
     </div>
   </nav>`;
   const footer = `
@@ -46,7 +46,7 @@
     </div>
     <div><h2 class="font-display text-lg mb-3">Explore</h2><ul class="space-y-2">
       <li><a class="hover:text-orange" href="index.html">Home</a></li><li><a class="hover:text-orange" href="about.html">About Us</a></li>
-      <li><a class="hover:text-orange" href="our-work.html">Our Work</a></li><li><a class="hover:text-orange" href="our-work.html#get-involved">Get involved</a></li></ul></div>
+      <li><a class="hover:text-orange" href="our-work.html">Our Work</a></li><li><a class="hover:text-orange" href="contact-us.html">Get involved</a></li></ul></div>
     <div><h2 class="font-display text-lg mb-3">Our work</h2><ul class="space-y-2">
       ${workItems
         .slice(0, 4)
