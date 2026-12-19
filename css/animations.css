@@ -1,132 +1,123 @@
-/* Shared animations: scroll reveal, hero entrance, card/button/icon hover */
-
-/* Scroll reveal */
-.motion-reveal {
-  opacity: 0;
-  transform: translateY(26px);
-  transition:
-    opacity 0.75s ease,
-    transform 0.75s cubic-bezier(0.2, 0.7, 0.2, 1);
-  transition-delay: var(--reveal-delay, 0ms);
-}
-
-.motion-reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* Hero entrance */
-.hero-copy > * {
-  animation: hero-enter 0.8s both cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-.hero-copy > *:nth-child(1) {
-  animation-delay: 0.12s;
-}
-
-.hero-copy > *:nth-child(2) {
-  animation-delay: 0.28s;
-}
-
-.hero-copy > *:nth-child(3) {
-  animation-delay: 0.42s;
-}
-
-.hero-image {
-  animation: hero-image-enter 1s 0.2s both cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-.hero-image img {
-  animation: gentle-float 6s 1.2s ease-in-out infinite;
-}
-
-/* Card hover */
-.card,
-.on-dark a.block {
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease,
-    background-color 0.3s ease;
-}
-
-.card:hover,
-.on-dark a.block:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 18px 38px rgba(35, 24, 18, 0.12);
-}
-
-/* Button hover */
-.btn {
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease,
-    background-color 0.25s ease;
-}
-
-.btn:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 9px 20px rgba(35, 24, 18, 0.16);
-}
-
-/* Icon hover */
-.icon {
-  transition: transform 0.35s ease;
-}
-
-.card:hover .icon,
-.on-dark a.block:hover .icon {
-  transform: scale(1.1) rotate(-4deg);
-}
+/* Shared scroll-triggered alternating animations and micro-interactions */
 
 .stat {
   display: inline-block;
+  font-variant-numeric: tabular-nums;
 }
 
-/* Keyframes */
-@keyframes hero-enter {
-  from {
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    --reveal-distance: 36px;
+    --reveal-prose-distance: 22px;
+    --reveal-duration: 0.8s;
+    --reveal-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  @media (min-width: 640px) {
+    :root {
+      --reveal-distance: 52px;
+      --reveal-prose-distance: 26px;
+    }
+  }
+
+  /* Initial hidden/offset state only activates when JS initializes .anim-ready */
+  .anim-ready .motion-reveal {
     opacity: 0;
-    transform: translateY(22px);
+    will-change: opacity, transform;
+    transition:
+      opacity var(--reveal-duration) var(--reveal-ease),
+      transform var(--reveal-duration) var(--reveal-ease);
+    transition-delay: 0ms;
   }
-  to {
+
+  .anim-ready .motion-reveal.reveal-up {
+    transform: translate3d(0, var(--reveal-distance), 0) scale(0.95);
+  }
+
+  .anim-ready .motion-reveal.reveal-down {
+    transform: translate3d(0, calc(var(--reveal-distance) * -1), 0) scale(0.95);
+  }
+
+  .anim-ready .motion-reveal.reveal-prose.reveal-up {
+    transform: translate3d(0, var(--reveal-prose-distance), 0);
+  }
+
+  .anim-ready .motion-reveal.reveal-prose.reveal-down {
+    transform: translate3d(0, calc(var(--reveal-prose-distance) * -1), 0);
+  }
+
+  .anim-ready .motion-reveal.is-visible {
     opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes hero-image-enter {
-  from {
-    opacity: 0;
-    transform: translateX(32px) scale(0.97);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0) scale(1);
-  }
-}
-
-@keyframes gentle-float {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-8px);
-  }
-}
-
-/* Accessibility */
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
+    transform: translate3d(0, 0, 0) scale(1);
+    transition-delay: var(--reveal-delay, 0ms);
   }
 
-  .motion-reveal {
-    opacity: 1;
-    transform: none;
+  .anim-ready .motion-reveal.reveal-settled {
+    will-change: auto;
+    transition-delay: 0ms;
+  }
+
+  /* Preserve smooth hover states alongside reveal transitions */
+  .anim-ready .card.motion-reveal:not(.reveal-settled),
+  .anim-ready .on-dark a.block.motion-reveal:not(.reveal-settled),
+  .anim-ready .btn.motion-reveal:not(.reveal-settled) {
+    transition:
+      opacity var(--reveal-duration) var(--reveal-ease),
+      transform var(--reveal-duration) var(--reveal-ease),
+      box-shadow 0.28s ease,
+      background-color 0.25s ease,
+      border-color 0.25s ease,
+      color 0.25s ease;
+  }
+
+  .card:not(.motion-reveal),
+  .card.reveal-settled,
+  .on-dark a.block:not(.motion-reveal),
+  .on-dark a.block.reveal-settled {
+    transition:
+      transform 0.3s var(--reveal-ease),
+      box-shadow 0.3s ease,
+      background-color 0.25s ease;
+  }
+
+  .card:not(.motion-reveal):hover,
+  .card.reveal-settled:hover,
+  .on-dark a.block:not(.motion-reveal):hover,
+  .on-dark a.block.reveal-settled:hover {
+    transform: translate3d(0, -6px, 0);
+    box-shadow: 0 18px 36px rgba(35, 24, 18, 0.12);
+  }
+
+  .btn:not(.motion-reveal),
+  .btn.reveal-settled {
+    transition:
+      transform 0.25s var(--reveal-ease),
+      box-shadow 0.25s ease,
+      background-color 0.2s ease,
+      border-color 0.2s ease,
+      color 0.2s ease;
+  }
+
+  .btn:not(.motion-reveal):hover,
+  .btn.reveal-settled:hover {
+    transform: translate3d(0, -3px, 0);
+    box-shadow: 0 10px 22px rgba(35, 24, 18, 0.16);
+  }
+
+  .icon {
+    transition: transform 0.35s var(--reveal-ease);
+  }
+
+  .card:hover .icon,
+  .on-dark a.block:hover .icon {
+    transform: scale(1.1) rotate(-3deg);
+  }
+
+  .offset img {
+    transition: transform 0.5s var(--reveal-ease);
+  }
+
+  .offset:hover img {
+    transform: scale(1.025);
   }
 }

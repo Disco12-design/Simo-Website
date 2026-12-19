@@ -115,36 +115,4 @@
       p.classList.toggle("open", o);
     }),
   );
-
-  // count-up for impact targets (once, when scrolled into view)
-  const nums = document.querySelectorAll("[data-count]");
-  if (
-    nums.length &&
-    "IntersectionObserver" in window &&
-    !matchMedia("(prefers-reduced-motion: reduce)").matches
-  ) {
-    const io = new IntersectionObserver(
-      (es) =>
-        es.forEach((en) => {
-          if (!en.isIntersecting) return;
-          io.unobserve(en.target);
-          const el = en.target,
-            end = +el.dataset.count,
-            t0 = performance.now();
-          const step = (t) => {
-            const k = Math.min((t - t0) / 1200, 1);
-            el.textContent = Math.round(
-              end * (1 - Math.pow(1 - k, 3)),
-            ).toLocaleString("en-US");
-            if (k < 1) requestAnimationFrame(step);
-          };
-          requestAnimationFrame(step);
-        }),
-      { threshold: 0.5 },
-    );
-    nums.forEach((n) => {
-      n.textContent = "0";
-      io.observe(n);
-    });
-  }
 })();

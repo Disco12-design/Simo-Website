@@ -22,59 +22,7 @@
     <script src="https://cdn.tailwindcss.com/3.4.17"></script>
     <script src="js/tailwind-config.js"></script>
     <link rel="stylesheet" href="css/styles.css" />
-
-    <style>
-      html {
-        scroll-behavior: smooth;
-      }
-
-      /* Form-specific styles */
-      .apply-form input,
-      .apply-form textarea {
-        width: 100%;
-        padding: 0.85rem 1rem;
-        border: 1px solid #efdccf;
-        border-radius: 10px;
-        font-family: "Source Sans 3", system-ui, sans-serif;
-        font-size: 1rem;
-        color: var(--ink);
-        background: #fff;
-        outline: none;
-        transition: border-color 0.2s, box-shadow 0.2s;
-      }
-
-      .apply-form input::placeholder,
-      .apply-form textarea::placeholder {
-        color: #84716b;
-      }
-
-      .apply-form input:focus,
-      .apply-form textarea:focus {
-        border-color: var(--orange);
-        box-shadow: 0 0 0 3px rgba(245, 134, 52, 0.15);
-      }
-
-      .apply-form textarea {
-        resize: vertical;
-        min-height: 110px;
-      }
-
-      /* Accessibility */
-      @media (prefers-reduced-motion: reduce) {
-        html {
-          scroll-behavior: auto;
-        }
-
-        *,
-        *::before,
-        *::after {
-          animation-duration: 0.01ms !important;
-          animation-iteration-count: 1 !important;
-          transition-duration: 0.01ms !important;
-          scroll-behavior: auto !important;
-        }
-      }
-    </style>
+    <link rel="stylesheet" href="css/animations.css" />
   </head>
 
   <body data-page="contact">
@@ -171,5 +119,6 @@
     <footer id="site-footer" class="on-dark"></footer>
 
     <script src="js/script.js"></script>
+    <script src="js/animations.js"></script>
   </body>
 </html>
