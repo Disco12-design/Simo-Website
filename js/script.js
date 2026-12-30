@@ -5,9 +5,6 @@
     `<a href="${href}" class="${cls}"${page === key ? ' aria-current="page"' : ""}>${text}</a>`;
   const workItems = [
     ["our-work.html#pillars", "Programme pillars"],
-    ["our-work.html#who-we-serve", "Who we serve"],
-    ["our-work.html#impact", "Impact targets"],
-    ["our-work.html#roadmap", "Roadmap"],
     ["our-work.html#get-involved", "Partner with us"],
   ];
   const header = `
@@ -46,7 +43,8 @@
     </div>
     <div><h2 class="font-display text-lg mb-3">Explore</h2><ul class="space-y-2">
       <li><a class="hover:text-orange" href="index.html">Home</a></li><li><a class="hover:text-orange" href="about.html">About Us</a></li>
-      <li><a class="hover:text-orange" href="our-work.html">Our Work</a></li><li><a class="hover:text-orange" href="contact-us.html">Get involved</a></li></ul></div>
+      <li><a class="hover:text-orange" href="our-work.html">Our Work</a></li><li><a class="hover:text-orange" href="contact-us.html">Get involved</a></li></ul>
+      </div>
     <div><h2 class="font-display text-lg mb-3">Our work</h2><ul class="space-y-2">
       ${workItems
         .slice(0, 4)
