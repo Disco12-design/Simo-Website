@@ -65,7 +65,8 @@
         )
         .join("")}</ul></div>
     <div id="contact" class="lg:col-span-3"><h2 class="font-display text-lg mb-3 text-white">Contact</h2>
-      <p class="text-[#e6d6cc] text-sm leading-relaxed">Email, telephone, website and physical address to be added.</p>
+      <p class="text-sm"><a class="text-[#e6d6cc] hover:text-orange transition-colors" href="mailto:info@nqobaniinitiative.org.za">info@nqobaniinitiative.org.za</a></p>
+      <p class="mt-2 text-[#cdb9ae] text-xs leading-relaxed">Telephone, website and physical address to be added.</p>
       <a href="contact-us.html" class="btn btn-primary mt-5 !min-h-[42px] !px-5 text-sm">Get in touch</a>
     </div>
   </div>
