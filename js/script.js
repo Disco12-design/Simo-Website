@@ -44,7 +44,7 @@
         <p class="font-display text-sm font-medium text-white">The Nqobani Development Initiative NPC</p>
         <dl class="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm text-[#cdb9ae]">
           <div><dt class="sr-only">NPO Number</dt><dd>NPO Number - 335 820 NPO</dd></div>
-          <div><dt class="sr-only">Registration Number</dt><dd>Registration No: 98/001994/08</dd></div>
+          <div><dt class="sr-only">Registration Number</dt><dd>Registration No: 2026/557100/08</dd></div>
           <div><dt class="sr-only">VAT Number</dt><dd>VAT No: 4160197192</dd></div>
           <div><dt class="sr-only">PBO Number</dt><dd>PBO No: 930010654</dd></div>
         </dl>
