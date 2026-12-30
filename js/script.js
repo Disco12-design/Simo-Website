@@ -36,29 +36,42 @@
     </div>
   </nav>`;
   const footer = `
-  <div class="wrap py-14 grid gap-10 md:grid-cols-2 lg:grid-cols-4">
-    <div class="lg:col-span-1">
+  <div class="wrap py-14 grid gap-10 md:grid-cols-2 lg:grid-cols-12">
+    <div class="lg:col-span-5">
       <div class="inline-block bg-white rounded-xl p-3"><img src="assets/images/logo.png" alt="the Nqobani Development Initiative" width="168" height="51" class="h-10 w-auto"></div>
-      <p class="mt-4 text-[#e6d6cc]">Creating digitally empowered communities.</p>
-    </div>
-    <div><h2 class="font-display text-lg mb-3">Explore</h2><ul class="space-y-2">
-      <li><a class="hover:text-orange" href="index.html">Home</a></li><li><a class="hover:text-orange" href="about.html">About Us</a></li>
-      <li><a class="hover:text-orange" href="our-work.html">Our Work</a></li><li><a class="hover:text-orange" href="contact-us.html">Get involved</a></li></ul>
+      <p class="mt-4 text-[#e6d6cc] max-w-sm">Creating digitally empowered communities.</p>
+      <div class="mt-5 pt-5 border-t border-white/15 max-w-md">
+        <p class="font-display text-sm font-medium text-white">The Nqobani Development Initiative NPC</p>
+        <dl class="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm text-[#cdb9ae]">
+          <div><dt class="sr-only">NPO Number</dt><dd>NPO Number - 335 820 NPO</dd></div>
+          <div><dt class="sr-only">Registration Number</dt><dd>Registration No: 98/001994/08</dd></div>
+          <div><dt class="sr-only">VAT Number</dt><dd>VAT No: 4160197192</dd></div>
+          <div><dt class="sr-only">PBO Number</dt><dd>PBO No: 930010654</dd></div>
+        </dl>
       </div>
-    <div><h2 class="font-display text-lg mb-3">Our work</h2><ul class="space-y-2">
+    </div>
+    <div class="lg:col-span-2"><h2 class="font-display text-lg mb-3 text-white">Explore</h2><ul class="space-y-2.5 text-[#e6d6cc]">
+      <li><a class="hover:text-orange transition-colors" href="index.html">Home</a></li>
+      <li><a class="hover:text-orange transition-colors" href="about.html">About Us</a></li>
+      <li><a class="hover:text-orange transition-colors" href="our-work.html">Our Work</a></li>
+      <li><a class="hover:text-orange transition-colors" href="contact-us.html">Get involved</a></li></ul>
+    </div>
+    <div class="lg:col-span-2"><h2 class="font-display text-lg mb-3 text-white">Our work</h2><ul class="space-y-2.5 text-[#e6d6cc]">
       ${workItems
         .slice(0, 4)
         .map(
           (i) =>
-            `<li><a class="hover:text-orange" href="${i[0]}">${i[1]}</a></li>`,
+            `<li><a class="hover:text-orange transition-colors" href="${i[0]}">${i[1]}</a></li>`,
         )
         .join("")}</ul></div>
-    <div id="contact"><h2 class="font-display text-lg mb-3">Contact</h2>
-      <p class="text-[#e6d6cc]">Email, telephone, website and physical address to be added.</p>
-      <p class="mt-3 text-[#e6d6cc]">The Nqobani Development Initiative NPC<br>Registration number to be added.</p></div>
+    <div id="contact" class="lg:col-span-3"><h2 class="font-display text-lg mb-3 text-white">Contact</h2>
+      <p class="text-[#e6d6cc] text-sm leading-relaxed">Email, telephone, website and physical address to be added.</p>
+      <a href="contact-us.html" class="btn btn-primary mt-5 !min-h-[42px] !px-5 text-sm">Get in touch</a>
+    </div>
   </div>
-  <div class="border-t border-white/15"><div class="wrap py-5 text-sm text-[#cdb9ae] flex flex-wrap gap-x-6 gap-y-1 justify-between">
-    <span>&copy; 2026 The Nqobani Development Initiative NPC</span><a href="#main" class="hover:text-orange">Back to top</a></div></div>`;
+  <div class="border-t border-white/15"><div class="wrap py-5 text-sm text-[#cdb9ae] flex flex-wrap gap-x-6 gap-y-2 justify-between items-center">
+    <span>&copy; 2026 The Nqobani Development Initiative NPC</span>
+    <a href="#main" class="hover:text-orange transition-colors">Back to top</a></div></div>`;
   document.getElementById("site-header").innerHTML = header;
   document.getElementById("site-footer").innerHTML = footer;
 
