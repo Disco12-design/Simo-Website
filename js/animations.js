@@ -70,9 +70,12 @@
     );
 
     // Alternate direction within each section: 1st up, 2nd down, 3rd up, 4th down...
+    // Keep prose paragraphs moving in one direction (reveal-up) so consecutive paragraphs never overlap.
     sectionTargets.forEach((el, index) => {
-      el.classList.add("motion-reveal", index % 2 === 0 ? "reveal-up" : "reveal-down");
-      if (el.matches("p:not(.lead)") && !el.closest(".hero-copy")) {
+      const isProse = el.matches("p:not(.lead)") && !el.closest(".hero-copy");
+      const direction = isProse || index % 2 === 0 ? "reveal-up" : "reveal-down";
+      el.classList.add("motion-reveal", direction);
+      if (isProse) {
         el.classList.add("reveal-prose");
       }
       allTargets.push(el);

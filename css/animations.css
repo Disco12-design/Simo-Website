@@ -8,7 +8,7 @@
 @media (prefers-reduced-motion: no-preference) {
   :root {
     --reveal-distance: 36px;
-    --reveal-prose-distance: 22px;
+    --reveal-prose-distance: 14px;
     --reveal-duration: 0.8s;
     --reveal-ease: cubic-bezier(0.16, 1, 0.3, 1);
   }
@@ -16,7 +16,7 @@
   @media (min-width: 640px) {
     :root {
       --reveal-distance: 52px;
-      --reveal-prose-distance: 26px;
+      --reveal-prose-distance: 16px;
     }
   }
 
